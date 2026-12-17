@@ -63,7 +63,7 @@ jobs:
           name: VoxLive-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 30
 
       - name: Upload test reports
         if: always()
@@ -72,4 +72,4 @@ jobs:
           name: VoxLive-test-reports
           path: app/build/reports/tests/
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 30
