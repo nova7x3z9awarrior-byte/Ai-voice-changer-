@@ -1,0 +1,6 @@
+{
+  "name": "VoxLive",
+  "description": "Real-time low-latency DSP voice changer with live headphone monitoring, hardware loopback, floating overlay bubble, and AI natural voice studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

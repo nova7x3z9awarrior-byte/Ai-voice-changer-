@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">VoxLive</string>
+    <string name="nav_live">Live DSP</string>
+    <string name="nav_ai">AI Studio</string>
+    <string name="nav_clips">Clips</string>
+    <string name="nav_social">Bubble &amp; I/O</string>
+    <string name="notification_channel_name">VoxLive Audio Engine</string>
+    <string name="notification_channel_desc">Keeps live voice monitoring, recording, and floating bubble active</string>
+    <string name="notification_title_active">VoxLive Studio Active</string>
+    <string name="notification_action_stop">Stop All</string>
+    <string name="permission_mic_required">Microphone access is needed for live DSP voice conversion and recording.</string>
+    <string name="permission_mic_grant">Enable Microphone</string>
+    <string name="ai_firebase_notice">AI features require Firebase to connect to Gemini. Currently displaying labeled sample responses.</string>
+    <string name="share_chooser_title">Share Voice Clip</string>
+</resources>
